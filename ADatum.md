@@ -68,7 +68,8 @@ You have an Endpoint protection configuration profile that has the following Con
 - Folder protection: Enable
 
 - List of apps that have access to protected folders: C:\*\AppA.exe 
-- List of additional folders that need to be protected: D:\Folder1 Assignments:
+- List of additional folders that need to be protected: D:\Folder1
+- Assignments:
     - Included groups: Group2, GroupB
 
 ## Windows Autopilot Configuration
