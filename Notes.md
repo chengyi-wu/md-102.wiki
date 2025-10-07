@@ -29,4 +29,16 @@
 - **Kiosk:** The kiosk settings profile configures a device to run one app or run multiple apps. You can also customize other features on your kiosk, including a start menu and a web browser.
 - **VPN:** VPN settings assign VPN profiles to users and devices in your organization, so they can easily and securely connect to the network. Virtual private networks (VPNs) give users secure remote access to your company network. Devices use a VPN connection profile to start a connection with your VPN server.
 - **Wi-Fi:** Wi-Fi settings assign wireless network settings to users and devices. When you assign a Wi-Fi profile, users get access to your corporate Wi-Fi without having to configure it themselves.
-- **Custom profile:** Custom settings include the ability to assign device settings that aren't built-into Intune. Custom profiles will be explained in detail in a later unit.
+- **Custom profile:** Use Open Mobile Alliance Uniform Resource Identifier (**OMA-URI**) to assign device settings that aren't built-into Intune. .
+
+# [Role-based access control (RBAC) with Microsoft Intune](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/role-based-access-control)
+
+- **Application Manager:** Manages mobile and managed applications, can read device information and can view device configuration profiles.
+- **Endpoint Privilege Manager:** Manages Endpoint Privilege Management policies in the Intune console.
+- **Endpoint Privilege Reader:** Endpoint Privilege Readers can view Endpoint Privilege Management policies in the Intune console.
+- **Endpoint Security Manager:** Manages security and compliance features, such as security baselines, device compliance, Conditional Access, and Microsoft Defender for Endpoint.
+- **AHelp Desk Operator: Performs remote tasks on users and devices, and can assign applications or policies to users or devices.
+- **Intune Role Administrator:** Manages custom Intune roles and adds assignments for built-in Intune roles. It's the only Intune role that can assign permissions to Administrators.
+- **Policy and Profile Manager:** Manages compliance policy, configuration profiles, Apple enrollment, corporate device identifiers, and security baselines.
+- **Read Only Operator:** Views user, device, enrollment, configuration, and application information. Can't make changes to Intune.
+- **School Administrator:** School Administrators manage apps, settings, and devices for their groups in Intune for Education. They can take remote actions on devices, including remotely locking them, restarting them, and retiring them from management.
