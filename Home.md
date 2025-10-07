@@ -37,7 +37,7 @@
 - **Endpoint Privilege Manager:** Manages Endpoint Privilege Management policies in the Intune console.
 - **Endpoint Privilege Reader:** Endpoint Privilege Readers can view Endpoint Privilege Management policies in the Intune console.
 - **Endpoint Security Manager:** Manages security and compliance features, such as security baselines, device compliance, Conditional Access, and Microsoft Defender for Endpoint.
-- **AHelp Desk Operator: Performs remote tasks on users and devices, and can assign applications or policies to users or devices.
+- **AHelp Desk Operator:** Performs remote tasks on users and devices, and can assign applications or policies to users or devices.
 - **Intune Role Administrator:** Manages custom Intune roles and adds assignments for built-in Intune roles. It's the only Intune role that can assign permissions to Administrators.
 - **Policy and Profile Manager:** Manages compliance policy, configuration profiles, Apple enrollment, corporate device identifiers, and security baselines.
 - **Read Only Operator:** Views user, device, enrollment, configuration, and application information. Can't make changes to Intune.
